@@ -4,151 +4,513 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My HR Portfolio</title>
+<meta name="description" content="Harsharan Kour's MBA Career Planning Portfolio, focused on Human Resources, people management and organisational development.">
+<title>Harsharan Kour | HR Career Portfolio</title>
+
 <style>
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#faf8f4;color:#30332f;line-height:1.7}
-header{background:#303d36;color:white;padding:55px 9%}
-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-nav a{color:white;text-decoration:none;margin:5px}
-.hero{padding:60px 0}
-.hero small{letter-spacing:3px;color:#d9c7a6}
-h1{font-family:Georgia,serif;font-size:60px;line-height:1.15}
-.hero p{font-size:18px;color:#eee}
-section{padding:45px 9%;max-width:1100px;margin:auto}
-h2{font-family:Georgia,serif;font-size:32px;color:#35443b}
-.sub{color:#8a7961;letter-spacing:2px;font-size:12px}
-.card{background:white;padding:23px;border:1px solid #e9e3d9;border-radius:9px;margin:14px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.tag{display:inline-block;background:#eee9df;padding:6px 12px;border-radius:20px;margin:5px;font-size:13px}
-a{color:#536d5a}
-footer{text-align:center;background:#303d36;color:white;padding:30px}
-@media(max-width:600px){h1{font-size:44px}header{padding:35px 6%}section{padding:35px 6%}}
+:root {
+  --green: #293d33;
+  --green-light: #40594a;
+  --cream: #faf8f3;
+  --beige: #e6d8bf;
+  --gold: #a98b5e;
+  --text: #343a35;
+  --muted: #777b73;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+a { color: inherit; }
+
+header {
+  background: var(--green);
+  color: white;
+  padding: 25px 9% 90px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  margin: 0 8px;
+}
+
+nav a:hover { color: var(--beige); }
+
+.hero {
+  max-width: 850px;
+  padding: 95px 0 25px;
+}
+
+.eyebrow {
+  color: var(--beige);
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 8vw, 82px);
+  line-height: 1.08;
+  margin: 22px 0;
+  font-weight: normal;
+}
+
+.hero h1 span { color: var(--beige); }
+
+.hero p {
+  color: #e4e8e2;
+  font-size: 17px;
+  max-width: 620px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--beige);
+  color: var(--green);
+  padding: 12px 23px;
+  margin: 15px 10px 0 0;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.button-outline {
+  border: 1px solid var(--beige);
+  background: transparent;
+  color: white;
+}
+
+section {
+  padding: 75px 9%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-label {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  color: var(--green);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: normal;
+  margin: 10px 0 25px;
+}
+
+h3 { color: var(--green); }
+
+.intro {
+  max-width: 760px;
+  color: #5e645e;
+  font-size: 17px;
+}
+
+.card {
+  background: var(--white);
+  padding: 27px;
+  border: 1px solid #ebe5da;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 5px 20px rgba(40,50,40,.035);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(235px,1fr));
+  gap: 18px;
+}
+
+.card p { color: #646a64; }
+
+.project-number {
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 7px 13px;
+  margin: 5px;
+  border-radius: 30px;
+  background: #eee9df;
+  color: var(--green);
+  font-size: 13px;
+}
+
+.highlight {
+  background: #eee9df;
+  border-left: 4px solid var(--gold);
+  padding: 25px;
+  margin-top: 25px;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  color: var(--green);
+}
+
+.dark-section {
+  background: var(--green);
+  color: white;
+  max-width: none;
+  padding-left: 9%;
+  padding-right: 9%;
+}
+
+.dark-section h2 { color: white; }
+.dark-section .section-label { color: var(--beige); }
+.dark-section .card { color: var(--text); }
+
+.goal-title {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.profile-link {
+  color: var(--green-light);
+  font-weight: bold;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  background: #1d2d25;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer p { margin: 5px; }
+footer small { color: #d9c7a6; }
+
+@media(max-width:650px) {
+  header { padding: 20px 6% 60px; }
+  nav { align-items: flex-start; }
+  nav div { line-height: 2.4; }
+  nav a { margin: 0 7px 0 0; }
+  .hero { padding-top: 65px; }
+  section { padding: 55px 6%; }
+  .dark-section { padding-left: 6%; padding-right: 6%; }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<nav>
-<strong>MY PORTFOLIO</strong>
-<div>
-<a href="#about">ABOUT</a>
-<a href="#projects">PROJECTS</a>
-<a href="#skills">SKILLS</a>
-<a href="#goals">GOALS</a>
-</div>
-</nav>
-<div class="hero">
-<small>MY PROFESSIONAL JOURNEY</small>
-<h1>People.<br>Potential.<br>Progress.</h1>
-<p>Aspiring Human Resources Professional | Business Student</p>
-<p>Understanding people, developing potential and building positive workplaces.</p>
-</div>
+  <nav>
+    <div class="logo">HK. PORTFOLIO</div>
+    <div>
+      <a href="#about">ABOUT</a>
+      <a href="#career">CAREER</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="eyebrow">MBA · HUMAN RESOURCES · CAREER JOURNEY</div>
+    <h1>People.<br><span>Potential.</span><br>Progress.</h1>
+    <p><strong>Harsharan Kour</strong> | Aspiring Human Resources Professional</p>
+    <p>Exploring the connection between people, organisational growth and meaningful workplace experiences.</p>
+    <a class="button" href="#about">EXPLORE MY JOURNEY ↓</a>
+    <a class="button button-outline"
+       href="https://www.linkedin.com/in/harsharan-kour-061384291/"
+       target="_blank" rel="noopener">CONNECT ON LINKEDIN ↗</a>
+  </div>
 </header>
 
 <section id="about">
-<div class="sub">01 / INTRODUCTION</div>
-<h2>About Me</h2>
-<div class="card">
-<p>Hello! I am <b>[Your Name]</b>, a business student passionate about Human Resource Management and organisational development.</p>
-<p>I enjoy understanding how people work, what motivates them and how organisations can create supportive workplaces.</p>
-</div>
+  <div class="section-label">01 / GET TO KNOW ME</div>
+  <h2>About Me</h2>
+  <p class="intro">
+    Hello! I'm Harsharan Kour, an MBA student with a career interest
+    in Human Resource Management. I am interested in understanding
+    people, workplace behaviour and the role HR plays in building
+    effective organisations.
+  </p>
+  <div class="card">
+    <h3>My professional introduction</h3>
+    <p>
+      My academic journey has helped me explore organisational
+      behaviour, management, business research, marketing and
+      entrepreneurship. Through classroom projects and practical
+      business experiences, I have developed an interest in
+      communication, teamwork, problem-solving and people management.
+    </p>
+    <p>
+      I aim to keep learning, gain practical exposure and develop
+      the professional capabilities needed for a career in HR.
+    </p>
+  </div>
+  <div class="highlight">
+    "Behind every successful organisation is a team of people
+    who feel valued, supported and motivated."
+  </div>
 </section>
 
 <section id="career">
-<div class="sub">02 / MY DIRECTION</div>
-<h2>Career Aspiration</h2>
-<div class="card">
-<p>My goal is to become a skilled HR professional with knowledge of recruitment, employee engagement, learning and development, and performance management.</p>
-<p>I aspire to connect employee growth with organisational success.</p>
-<b>Great organisations grow when their people grow.</b>
-</div>
-</section>
-
-<section id="projects">
-<div class="sub">03 / LEARNING BY DOING</div>
-<h2>My Projects</h2>
-<div class="grid">
-<div class="card">
-<h3>Nestlé Logistics Jammu</h3>
-<p>Academic organisational behaviour project involving manager interaction, workplace challenges, VUCA analysis and a mind map.</p>
-<b>Learning:</b> Employee motivation, teamwork and organisational support.
-</div>
-<div class="card">
-<h3>BeadSea</h3>
-<p>Small-business experience exploring entrepreneurship, planning and customer needs.</p>
-<b>Learning:</b> Communication, responsibility and decision-making.
-</div>
-<div class="card">
-<h3>Business & Market Research</h3>
-<p>Academic exploration of consumer behaviour, business strategies and communication.</p>
-<b>Learning:</b> Research, analysis and presentation.
-</div>
-</div>
-</section>
-
-<section id="skills">
-<div class="sub">04 / MY CAPABILITIES</div>
-<h2>Skills & Development</h2>
-<div class="card">
-<span class="tag">HR Fundamentals</span>
-<span class="tag">Organisational Behaviour</span>
-<span class="tag">Employee Engagement</span>
-<span class="tag">Communication</span>
-<span class="tag">Teamwork</span>
-<span class="tag">Leadership Concepts</span>
-<span class="tag">Research</span>
-<span class="tag">Problem Solving</span>
-<p><b>Certifications:</b> Add your completed courses and certificates here.</p>
-</div>
-</section>
-
-<section id="experience">
-<div class="sub">05 / PRACTICAL EXPOSURE</div>
-<h2>Industry & Academic Exposure</h2>
-<div class="card">
-<p>Participated in a group academic project involving interaction with a manager in the Nestlé Logistics Jammu context.</p>
-<p>Explored workplace challenges and possible organisational solutions.</p>
-<p>Developed practical business understanding through BeadSea.</p>
-</div>
-</section>
-
-<section id="leadership">
-<div class="sub">06 / BEYOND ACADEMICS</div>
-<h2>Leadership & Activities</h2>
-<div class="card">
-<p>My group projects have helped me practise team coordination, sharing responsibilities, problem-solving and presentations.</p>
-<p>Add your verified leadership positions, volunteering and competitions here.</p>
-</div>
+  <div class="section-label">02 / MY PROFESSIONAL DIRECTION</div>
+  <h2>Career Aspiration</h2>
+  <p class="intro">
+    My career pathway is Human Resources. I aspire to contribute
+    to workplaces where employee development and organisational
+    success grow together.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <div class="goal-title">My area of interest</div>
+      <h3>Human Resource Management</h3>
+      <p>Talent acquisition, employee engagement, learning and
+      development, performance management and organisational culture.</p>
+    </div>
+    <div class="card">
+      <div class="goal-title">My purpose</div>
+      <h3>People Development</h3>
+      <p>To understand employee needs, encourage professional growth
+      and support positive workplace experiences.</p>
+    </div>
+  </div>
 </section>
 
 <section id="goals">
-<div class="sub">07 / LOOKING AHEAD</div>
-<h2>My Future Goals</h2>
-<div class="grid">
-<div class="card">
-<h3>Short-term Goals</h3>
-<p>Complete HR certifications, improve professional skills and gain internship experience.</p>
-</div>
-<div class="card">
-<h3>Long-term Goals</h3>
-<p>Develop expertise in strategic HR, employee development and organisational growth.</p>
-</div>
-</div>
+  <div class="section-label">03 / WHERE I'M HEADED</div>
+  <h2>My Career Goals</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="goal-title">Short-term goals</div>
+      <h3>Building My Foundation</h3>
+      <ul>
+        <li>Strengthen my HR knowledge and fundamentals.</li>
+        <li>Complete relevant professional courses and certifications.</li>
+        <li>Improve communication and presentation skills.</li>
+        <li>Gain internship and industry exposure.</li>
+        <li>Develop practical HR and analytical skills.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="goal-title">Long-term goals</div>
+      <h3>Growing as an HR Professional</h3>
+      <ul>
+        <li>Build a career in Human Resource Management.</li>
+        <li>Develop expertise in employee engagement and development.</li>
+        <li>Understand strategic HR practices.</li>
+        <li>Contribute to healthy organisational cultures.</li>
+        <li>Support employee and organisational growth.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-label">04 / LEARNING THROUGH EXPERIENCE</div>
+  <h2>Academic & Practical Projects</h2>
+  <p class="intro">
+    My projects have helped me connect classroom concepts with
+    business situations, teamwork and organisational challenges.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="project-number">PROJECT 01</div>
+      <h3>Nestlé Logistics Jammu</h3>
+      <p>
+        Participated in an academic project involving interaction
+        with a manager and exploration of workplace and logistics
+        challenges through an organisational behaviour perspective.
+      </p>
+      <p><strong>Key learning:</strong> Employee engagement,
+      motivation, teamwork, workplace support and problem-solving.</p>
+    </div>
+
+    <div class="card">
+      <div class="project-number">PROJECT 02</div>
+      <h3>BeadSea – Business Experience</h3>
+      <p>
+        Used my small-business experience as a practical example
+        to understand business planning, customer needs,
+        entrepreneurship and decision-making.
+      </p>
+      <p><strong>Key learning:</strong> Responsibility,
+      communication, initiative and business understanding.</p>
+    </div>
+
+    <div class="card">
+      <div class="project-number">PROJECT 03</div>
+      <h3>Business & Market Research</h3>
+      <p>
+        Explored market research, consumer behaviour,
+        competitive environments and business strategies
+        through academic learning.
+      </p>
+      <p><strong>Key learning:</strong> Research, analysis,
+      observation and presentation.</p>
+    </div>
+
+    <div class="card">
+      <div class="project-number">PROJECT 04</div>
+      <h3>Management & Organisational Behaviour</h3>
+      <p>
+        Studied workplace behaviour, motivation, leadership,
+        organisational structures, conflict and employee engagement.
+      </p>
+      <p><strong>Key learning:</strong> Understanding people
+      and organisational dynamics.</p>
+    </div>
+  </div>
+  <p><em>Project reports, photographs and supporting evidence
+  can be added to these sections as they become available.</em></p>
+</section>
+
+<section id="skills">
+  <div class="section-label">05 / MY CAPABILITIES</div>
+  <h2>Skills & Competencies</h2>
+  <div class="card">
+    <h3>HR & Management Knowledge</h3>
+    <span class="tag">HR Fundamentals</span>
+    <span class="tag">Organisational Behaviour</span>
+    <span class="tag">Employee Engagement Concepts</span>
+    <span class="tag">Motivation & Leadership</span>
+    <span class="tag">Business Management</span>
+    <span class="tag">Performance Management Concepts</span>
+  </div>
+  <div class="card">
+    <h3>Professional Skills</h3>
+    <span class="tag">Communication</span>
+    <span class="tag">Teamwork</span>
+    <span class="tag">Presentation</span>
+    <span class="tag">Research</span>
+    <span class="tag">Problem-Solving</span>
+    <span class="tag">Decision-Making</span>
+    <span class="tag">Time Management</span>
+  </div>
+  <p class="intro">
+    These are areas of knowledge and skills I am developing
+    throughout my MBA journey.
+  </p>
+</section>
+
+<section class="dark-section" id="exposure">
+  <div class="section-label">06 / BEYOND THE CLASSROOM</div>
+  <h2>Industry & Practical Exposure</h2>
+  <div class="card">
+    <h3>Learning from Business Situations</h3>
+    <p>
+      My academic interaction in the Nestlé Logistics Jammu
+      project gave me an opportunity to explore workplace
+      challenges and think about organisational solutions.
+    </p>
+    <p>
+      My BeadSea business experience also helped me understand
+      the importance of planning, communication, responsibility
+      and customer-focused decisions.
+    </p>
+  </div>
+</section>
+
+<section id="development">
+  <div class="section-label">07 / CONTINUOUS IMPROVEMENT</div>
+  <h2>Certifications & Learning</h2>
+  <div class="card">
+    <h3>My Professional Development Journey</h3>
+    <p>
+      I am working towards strengthening my HR knowledge
+      through professional learning and relevant courses.
+    </p>
+    <p>
+      <strong>LinkedIn Learning:</strong> Course titles,
+      completion dates and certificates will be added here
+      after successful completion.
+    </p>
+    <p>
+      <strong>Certifications:</strong> To be updated with
+      verified certificates and supporting evidence.
+    </p>
+  </div>
+</section>
+
+<section id="leadership">
+  <div class="section-label">08 / COLLABORATION & GROWTH</div>
+  <h2>Leadership & Teamwork</h2>
+  <div class="card">
+    <p>
+      Group-based academic projects have helped me practise
+      collaboration, sharing responsibilities, exchanging ideas
+      and presenting solutions.
+    </p>
+    <p>
+      I aim to further develop my leadership abilities through
+      practical experience, teamwork and professional learning.
+    </p>
+    <p>
+      Verified leadership positions, volunteering and
+      achievements will be added as applicable.
+    </p>
+  </div>
 </section>
 
 <section id="contact">
-<div class="sub">08 / CONNECT</div>
-<h2>Let's Connect</h2>
-<div class="card">
-<p>Thank you for visiting my portfolio.</p>
-<p>LinkedIn: <a href="YOUR-LINKEDIN-URL">My LinkedIn Profile</a></p>
-<p>Email: [Your professional email]</p>
-</div>
+  <div class="section-label">09 / LET'S CONNECT</div>
+  <h2>Thank You for Visiting</h2>
+  <p class="intro">
+    I believe that continuous learning, meaningful collaboration
+    and understanding people are important steps towards
+    professional growth.
+  </p>
+  <div class="card">
+    <h3>Harsharan Kour</h3>
+    <p>MBA | Aspiring Human Resources Professional</p>
+    <p>
+      LinkedIn:
+      <a class="profile-link"
+      href="https://www.linkedin.com/in/harsharan-kour-061384291/"
+      target="_blank" rel="noopener">
+      Connect with me on LinkedIn ↗
+      </a>
+    </p>
+  </div>
 </section>
 
 <footer>
-<p>PEOPLE. POTENTIAL. PROGRESS.</p>
-<p>My Professional Portfolio | Human Resources</p>
+  <p><strong>HARSHARAN KOUR</strong></p>
+  <p>PEOPLE. POTENTIAL. PROGRESS.</p>
+  <small>Career Planning Portfolio · Human Resources · 2026</small>
 </footer>
+
 </body>
 </html>
